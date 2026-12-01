@@ -21,8 +21,6 @@ The project was developed in response to a problem statement from **Meteorologic
 
 The work covers data acquisition, parsing and quality checks, feature engineering, baseline modelling, sequence modelling, model comparison, selective ensembling, evaluation and a dashboard/API-based delivery pipeline.
 
-> **Project status:** Research and working prototype. The report describes the proposed operational MLOps design; it should not be interpreted as a fully validated production system or an officially adopted IMD forecasting service.
-
 ## Problem Statement
 
 Build a system that forecasts aviation-relevant weather conditions at VABB six hours ahead using METAR surface observations. The project focuses on:
