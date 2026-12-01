@@ -257,37 +257,6 @@ This is the proposed operational architecture described in the project report; i
 | Drift monitoring | Evidently AI |
 | Visualisation | Plotly / dashboard charts |
 
-## Repository Structure
-
-The structure below is a suggested presentation for the GitHub repository. Adjust folder names to match the actual files committed.
-
-```text
-ENDEAVOUR-1/
-├── README.md
-├── assets/
-│   ├── system_workflow.png
-│   ├── ensemble_architecture.png
-│   ├── dashboard_overview.png
-│   ├── fog_alert_panel.png
-│   ├── forecast_trends.png
-│   └── mlops_pipeline.png
-├── data/
-│   └── README.md
-├── notebooks/
-├── src/
-│   ├── data/
-│   ├── features/
-│   ├── models/
-│   └── inference/
-├── api/
-├── dashboard/
-├── pipelines/
-├── requirements.txt
-└── .gitignore
-```
-
-Do not upload restricted or sensitive raw datasets. If the METAR data or any project artefacts cannot be redistributed, provide instructions or source references instead of committing the data.
-
 ## Limitations and Future Work
 
 The current work has several limitations that should be considered before operational adoption:
@@ -305,8 +274,6 @@ Potential future work includes adding NWP or satellite-derived features, expandi
 ## Acknowledgement
 
 This project was undertaken in the context of a problem statement from **Meteorological Watch Office (MWO), Mumbai, India Meteorological Department (IMD)**.
-
-The project report lists **Aryan Maurya and Mayank Upadhyay** as principal investigators.
 
 ---
 
